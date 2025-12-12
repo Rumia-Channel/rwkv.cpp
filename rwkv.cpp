@@ -18,6 +18,10 @@
 #include "ggml-blas.h"
 #endif
 
+#ifdef GGML_USE_SYCL
+#include "ggml-sycl.h"
+#endif
+
 #include <string>
 #include <vector>
 #include <cstring>
